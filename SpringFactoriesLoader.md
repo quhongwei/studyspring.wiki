@@ -16,5 +16,4 @@ SpringFactoriesLoader是spring内置工具类，用来加载classpath下路径ME
 						result.add(factoryTypeName, factoryImplementationName.trim());
 					}
 				}
-			}
-`
+			}`
